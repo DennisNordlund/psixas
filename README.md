@@ -1,3 +1,11 @@
+> **This is a fork, not a separate project.** PSIXAS is written and maintained by
+> [Masterluke87](https://github.com/Masterluke87) in the original repository,
+> **[Masterluke87/psixas](https://github.com/Masterluke87/psixas)**; the method paper is
+> C. Ehlert and T. Klamroth, [J. Comput. Chem. 2020](https://onlinelibrary.wiley.com/doi/full/10.1002/jcc.26219).
+> Please use, cite and contribute there. This fork exists only to offer small fixes back to
+> the original as pull requests (branches `fix-augbas-import`, `fix-sad-guess-psi4-1.11`;
+> `fixes-173d201` = both together). Nothing here is new work beyond those fixes.
+
 <p align="center">
   <img src="./logo.png" align="center" width="150" title="PSIXAS">
 </p>
