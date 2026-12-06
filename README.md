@@ -2,9 +2,18 @@
 > [Masterluke87](https://github.com/Masterluke87) in the original repository,
 > **[Masterluke87/psixas](https://github.com/Masterluke87/psixas)**; the method paper is
 > C. Ehlert and T. Klamroth, [J. Comput. Chem. 2020](https://onlinelibrary.wiley.com/doi/full/10.1002/jcc.26219).
-> Please use, cite and contribute there. This fork exists only to offer small fixes back to
-> the original as pull requests (branches `fix-augbas-import`, `fix-sad-guess-psi4-1.11`;
-> `fixes-173d201` = both together). Nothing here is new work beyond those fixes.
+> Please use, cite and contribute there. This fork carries a few small additions on top of
+> commit `173d201`, one commit each, every one offered back to the original as a pull request
+> and every option defaulting to the original behaviour:
+>
+> - two fixes: the `augBas` import for `USE_AUG`, and a SAD-guess fallback for psi4 1.10.1-1.11
+>   (branch `fixes-173d201` = these two only);
+> - `EX_MAXITER` / `EX_ACCEPT_MAXITER`: a separate iteration cap for the excited-state SCF, and
+>   the option to keep its last iterate at the cap (psi4 variable `EX CONVERGED`);
+> - an optional `h_extra` keyword of `energy('psixas', ...)`: a user one-electron term added to
+>   the core Hamiltonian in every basis PSIXAS builds;
+> - `DMIX`: density mixing as an alternative to Fock damping, for metal clusters and other
+>   small-gap systems.
 
 <p align="center">
   <img src="./logo.png" align="center" width="150" title="PSIXAS">
